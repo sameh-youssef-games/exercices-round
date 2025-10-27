@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Decimal Dash</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;700&family=Jomhuria&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div id="gameContainer">
+        <button id="exitGame" class="exit-button" title="Exit Game">X</button>
+
+        <audio id="bgMusic" src="sounds/bg.mp3" loop></audio>
+        <audio id="correctSound" src="sounds/correct.mp3"></audio>
+        <audio id="wrongSound" src="sounds/wrong.mp3"></audio>
+        <div id="languageScreen" class="screen active">
+            <h1 class="main-title">Decimal Dash</h1>
+            <p>Please select your language:</p>
+            <div class="lang-options">
+                <button class="lang-button" data-lang="en">English</button>
+                <button class="lang-button" data-lang="fr">Français</button>
+                <button class="lang-button" data-lang="ar">العربية</button>
+            </div>
+        </div>
+
+        <div id="startScreen" class="screen">
+            <h2 id="startTitle">Ready to Master Decimals?</h2>
+            <p id="startInstructions">Enter your name and click 'Start' to begin!</p>
+            <label id="playerNameLabel" for="playerNameInput">Player Name:</label>
+            <input type="text" id="playerNameInput" maxlength="20" required>
+            <button id="startButton" class="game-button">Start Game</button>
+            <button id="showResultsButton" class="game-button secondary">Show Previous Results</button>
+        </div>
+
+        <div id="gameScreen" class="screen">
+            <div class="header-bar">
+                <span id="questionCounter">Q: 1/10</span>
+                <span id="scoreDisplay">Score: 0</span>
+            </div>
+            <div class="timer-container">
+                <div id="timerBar"></div>
+            </div>
+            
+            <div class="question-box">
+                <h3 id="questionText">Question text will appear here...</h3>
+            </div>
+            
+            <div id="optionsContainer" class="options-grid">
+                </div>
+            
+            <p id="feedback" class="feedback-text"></p>
+        </div>
+
+        <div id="certificateScreen" class="screen">
+            <div class="certificate">
+                <h1 id="certTitle">Certificate of Achievement</h1>
+                <p class="cert-line" id="certName">Player: </p>
+                <p class="cert-line" id="certScore">Score: </p>
+                <p class="cert-line" id="certPercent">Percentage: </p>
+                <p id="certEncouragement" class="encouragement"></p>
+                
+                <div class="button-group">
+                    <button id="printCertificateButton" class="game-button">Print Certificate</button>
+                    <button id="playAgainButton" class="game-button secondary">Play Again</button>
+                </div>
+            </div>
+        </div>
+
+        <div id="resultsScreen" class="screen">
+            <h2 id="resultsTitle">Student Results Table</h2>
+            <div class="table-container">
+                <table id="resultsTable">
+                    <thead>
+                        <tr>
+                            <th id="thName">Name</th>
+                            <th id="thScore">Score</th>
+                            <th id="thPercent">Percent</th>
+                            <th id="thDate">Date</th>
+                        </tr>
+                    </thead>
+                    <tbody id="resultsTableBody">
+                        </tbody>
+                </table>
+            </div>
+            <button id="backToStartButton" class="game-button secondary">Back to Start</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
